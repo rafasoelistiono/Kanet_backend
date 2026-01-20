@@ -1,0 +1,16 @@
+[
+  {
+    "mac": "D6:3B:93:4E:04:29",
+    "name": "Unknown",
+    "uuid": null,
+    "major": null,
+    "minor": null,
+    "tx_power": -59,
+    "company_id": null,
+    "battery": null,
+    "rssi": -27,
+    "rssi_avg": -27.0,
+    "distance_m": 0.2,
+    "last_seen": "2025-10-27T14:46:02.117847"
+  }
+]
